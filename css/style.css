@@ -1,0 +1,33 @@
+:root {
+  /* رنگ‌های برند MELO */
+  --soft-daisy: #F4E1A7;
+  --coconut-shell: #3B2414;
+  --dusty-coral: #DAA095;
+  --pink-sand: #E7CCC5;
+  --almond-cream: #F5EADC;
+  --blush-petal: #FFD7DB;
+  --dusty-rose: #E18498;
+  --espresso: #402E2A;
+
+  /* رنگ‌های پویا؛ با انتخاب کوکی عوض می‌شن */
+  --world-bg1: var(--almond-cream);
+  --world-bg2: var(--blush-petal);
+  --world-accent: var(--dusty-rose);
+  --world-text: var(--espresso);
+
+  --radius: 22px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: "Poppins", "Vazirmatn", system-ui, sans-serif;
+  color: var(--world-text);
+  background: linear-gradient(160deg, var(--world-bg1), var(--world-bg2));
+  min-height: 100vh;
+  transition: background 1s var(--ease), color .6s var(--ease);
+}
+
+img { max-width: 100%; display: block; }
+button { font: inherit; cursor: pointer; border: 0; }
